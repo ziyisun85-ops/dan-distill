@@ -1,0 +1,17 @@
+{
+  "mcpServers": {
+    "wechat": {
+      "command": "G:/Code/Ai-chat/.venv/Scripts/python.exe",
+      "args": [
+        "-I",
+        "-X",
+        "utf8",
+        "G:/Code/Ai-chat/wechat_vision_mcp.py",
+        "--transport",
+        "stdio",
+        "--log-level",
+        "WARNING"
+      ]
+    }
+  }
+}

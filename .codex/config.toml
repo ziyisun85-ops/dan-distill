@@ -1,0 +1,15 @@
+[mcp_servers.wechat]
+command = "G:/Code/Ai-chat/.venv/Scripts/python.exe"
+args = ["-I", "-X", "utf8", "G:/Code/Ai-chat/wechat_vision_mcp.py", "--transport", "stdio", "--log-level", "WARNING"]
+startup_timeout_sec = 30
+tool_timeout_sec = 120
+enabled_tools = ["wechat_get_recent_sessions","wechat_check_new_messages","wechat_get_chat_history","wechat_send_message"]
+
+[mcp_servers.wechat.tools.wechat_send_message]
+approval_mode = "prompt"
+
+[mcp_servers.wechat.tools.wechat_get_recent_sessions]
+approval_mode = "approve"
+
+[mcp_servers.wechat.tools.wechat_check_new_messages]
+approval_mode = "approve"
